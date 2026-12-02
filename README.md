@@ -1,5 +1,7 @@
 # rackbench-lab
 
+**Read online:** [adam-bouafia.github.io/rackbench-lab](https://adam-bouafia.github.io/rackbench-lab/)
+
 The hands-on lab behind [Rackbench](https://rackbench.vercel.app) ([source](https://github.com/adam-bouafia/rackbench)): a small data center rack that runs on one Linux machine, for practising how racks are built, tested and repaired.
 
 Three Ubuntu nodes on KVM and libvirt that report like two-socket servers (serial numbers, a BIOS version, two NUMA nodes); emulated BMCs that answer IPMI and Redfish; OpenBMC in QEMU as real BMC firmware; an iPXE server that boots machines from the network; a firmware tool that plays a vendor update tool; and a fault injector that plays the bad disk, the bad cable and the dead BMC.
